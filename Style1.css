@@ -1,0 +1,168 @@
+/* TECHNO FUTURISTIC DESIGN WITH EFFECTS */
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(270deg, #020617, #0f172a, #020617);
+    background-size: 400% 400%;
+    animation: bgMove 12s infinite linear;
+    color: #e2e8f0;
+    text-align: center;
+}
+
+/* Moving background effect */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Header glow */
+h1 {
+    color: #38bdf8;
+    text-shadow: 0 0 10px #38bdf8,
+                 0 0 20px #38bdf8,
+                 0 0 40px #0ea5e9;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #38bdf8; }
+    to { text-shadow: 0 0 25px #22d3ee; }
+}
+
+/* Image card */
+img {
+    display: block;
+    margin: 40px auto 10px auto;
+    width: 300px;
+    border-radius: 15px;
+    padding: 10px;
+    background: rgba(15,23,42,0.8);
+    box-shadow: 0 0 20px rgba(56,189,248,0.3);
+    transition: 0.4s;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Hover zoom + glow */
+img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px #22d3ee;
+}
+
+/* Description card */
+img + p {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+/* Card hover effect */
+img + p:hover {
+    transform: scale(1.02);
+}
+
+/* Price highlight */
+p:has(₱) {
+    color: #22c55e;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: 0 0 10px #22c55e;
+}
+
+/* Link effect */
+a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #22c55e;
+    text-shadow: 0 0 10px #22c55e;
+}
+
+/* Neon background glow */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(56,189,248,0.15), transparent);
+    z-index: -1;
+}
+/* TECHNO BACKGROUND EFFECT */
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    color: #e2e8f0;
+    text-align: center;
+    overflow-x: hidden;
+
+    /* Animated gradient background */
+    background: linear-gradient(-45deg, #020617, #0f172a, #020617, #1e293b);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+}
+
+/* Moving gradient animation */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Glowing tech light effect */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top, rgba(56,189,248,0.25), transparent),
+                radial-gradient(circle at bottom, rgba(34,211,238,0.15), transparent);
+    z-index: -1;
+}
+
+/* Moving grid lines like tech interface */
+body::after {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    animation: gridMove 20s linear infinite;
+    z-index: -1;
+}
+
+/* Grid movement */
+@keyframes gridMove {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(40px);
+    }
+}
